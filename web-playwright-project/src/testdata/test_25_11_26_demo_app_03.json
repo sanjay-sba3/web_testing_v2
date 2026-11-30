@@ -1,0 +1,6 @@
+{
+  "firstName": "E2EFirstName",
+  "lastName": "E2ELastName",
+  "email": "{{random.email}}",
+  "password": "password123!"
+}
