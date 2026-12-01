@@ -1,0 +1,10 @@
+{
+  "e2eUser": {
+    "password": "S3cure!Password01",
+    "firstName": "Test",
+    "lastName": "User",
+    "age": "25",
+    "gender": "Male"
+  },
+  "otp": "123456"
+}
