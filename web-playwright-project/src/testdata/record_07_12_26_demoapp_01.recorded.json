@@ -1,0 +1,43 @@
+{
+  "TC1": {
+    "username": "${APP_USERNAME}",
+    "password": "${APP_PASSWORD}",
+    "otp": "123456"
+  },
+  "TC2": {
+    "username": "${APP_USERNAME}",
+    "password": "${APP_PASSWORD}",
+    "otp": "123456"
+  },
+  "TC3": {},
+  "TC4": {},
+  "TC5": {
+    "username": "${APP_USERNAME}",
+    "password": "${APP_PASSWORD}",
+    "otp": "123456"
+  },
+  "TC6": {},
+  "TC7": {
+    "username": "${APP_USERNAME}",
+    "password": "${APP_PASSWORD}"
+  },
+  "TC8": {},
+  "TC9": {
+    "username": "${APP_USERNAME}",
+    "password": "${APP_PASSWORD}",
+    "otp": "123456"
+  },
+  "TC10": {
+    "username": "${APP_USERNAME}",
+    "password": "${APP_PASSWORD}",
+    "otp": "123456"
+  },
+  "TC11": {},
+  "TC12": {
+    "username": "${APP_USERNAME}",
+    "password": "${APP_PASSWORD}"
+  },
+  "TC13": {
+    "password": "test123"
+  }
+}
