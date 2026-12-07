@@ -1,0 +1,46 @@
+{
+  "TC1": {
+    "username": "${APP_USERNAME}",
+    "password": "${APP_PASSWORD}",
+    "otp_digit_1": "1",
+    "otp_digit_2": "2",
+    "otp_digit_3": "3",
+    "otp_digit_4": "4",
+    "otp_digit_5": "5",
+    "otp_digit_6": "6"
+  },
+  "TC2": {
+    "username": "${APP_USERNAME}",
+    "password": "${APP_PASSWORD}",
+    "otp_digit_1": "1",
+    "otp_digit_2": "2",
+    "otp_digit_3": "3",
+    "otp_digit_4": "4",
+    "otp_digit_5": "5",
+    "otp_digit_6": "6"
+  },
+  "TC3": {},
+  "TC4": {},
+  "TC5": {
+    "username": "${APP_USERNAME}",
+    "password": "${APP_PASSWORD}",
+    "otp_digit_1": "1",
+    "otp_digit_2": "2",
+    "otp_digit_3": "3",
+    "otp_digit_4": "4",
+    "otp_digit_5": "5",
+    "otp_digit_6": "6"
+  },
+  "TC6": {},
+  "TC7": {
+    "username": "${APP_USERNAME}",
+    "password": "${APP_PASSWORD}",
+    "otp_digit_1": "0",
+    "otp_digit_2": "0",
+    "otp_digit_3": "0",
+    "otp_digit_4": "0",
+    "otp_digit_5": "0",
+    "otp_digit_6": "0"
+  },
+  "TC8": {}
+}
